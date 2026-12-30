@@ -2,7 +2,7 @@
 
 A free website by **VisionGATE** where GATE CSE and GATE DA students record their mistakes, find out why they happen, and practise them again before the exam.
 
-**Open the site:** https://YOUR-USERNAME.github.io/YOUR-REPO/
+**Open the site:** https://aarushiaiyyariitb.github.io/Student-Error-Log-VisionGATE/
 
 There is no account to create and nothing to install. Everything a student adds is saved in a folder on their own computer.
 
