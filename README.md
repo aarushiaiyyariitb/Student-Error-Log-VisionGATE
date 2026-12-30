@@ -95,7 +95,7 @@ To move to another computer, open the site there, choose a new folder and restor
 
 The site has no server, login or tracking code. Your mistakes, screenshots and PDFs are not sent to VisionGATE or anyone else.
 
-## Questions
+## FAQs
 
 **My mistakes are not showing. Are they lost?**
 You have probably opened a different folder. Click **Change folder** and pick the one that contains `website data (do not delete)`.
