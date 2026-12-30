@@ -1,1 +1,2 @@
-Download this index.html file and use it locally to log your errors made while preparing for GATE CSE
+Ready-to-use organised Error log for GATE CSE and DA doubts:
+Use this link: https://aarushiaiyyariitb.github.io/Student-Error-Log-VisionGATE/
